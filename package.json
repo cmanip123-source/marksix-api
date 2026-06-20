@@ -1,0 +1,21 @@
+{
+  "name": "marksix-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "scrape": "node -e \"require('./scraper').scrapeMarkSixData().then(d=>console.log(JSON.stringify(d,null,2))).catch(console.error)\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "express": "^5.2.1",
+    "node-cron": "^4.4.1",
+    "puppeteer": "^25.1.0"
+  }
+}
